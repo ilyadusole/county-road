@@ -6,3 +6,4 @@ graphify-out/.graphify_root
 graphify-out/.graphify_analysis.json
 graphify-out/.graphify_build.json
 graphify-out/.graphify_partition_cache.json
+*.pid
