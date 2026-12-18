@@ -1,4 +1,4 @@
-# Graph Report - dd1a5277d22c6c2c0415079c  (2026-12-18)
+# Graph Report - county-road  (2026-12-18)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
@@ -9,7 +9,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4adabd21`
+- Built from commit: `8a5606af`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
